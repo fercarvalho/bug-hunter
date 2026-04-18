@@ -1,0 +1,8 @@
+{
+  "name": "bug-hunter",
+  "description": "Exhaustive bug hunting with parallel specialized agents, mandatory tracking via TodoWrite, and plan-mode approval before any fix.",
+  "author": {
+    "name": "Fernando Carvalho",
+    "email": "fercarvalho10@gmail.com"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "description": "Intercepts bug-completeness questions and forces exhaustive re-verification",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/hooks-handlers/bug-question-detector.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

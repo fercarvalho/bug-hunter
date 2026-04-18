@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "local-plugins",
+  "description": "Plugins locais personalizados de Fernando Carvalho",
+  "owner": {
+    "name": "Fernando Carvalho",
+    "email": "contato@fercarvalho.com"
+  },
+  "plugins": [
+    {
+      "name": "bug-hunter",
+      "description": "Exhaustive bug hunting with parallel specialized agents, mandatory tracking via TodoWrite, and plan-mode approval before any fix.",
+      "author": {
+        "name": "Fernando Carvalho",
+        "email": "contato@fercarvalho.com"
+      },
+      "source": "./plugins/bug-hunter",
+      "category": "development"
+    }
+  ]
+}
