@@ -1,19 +1,13 @@
 ---
-name: bug-hunt
-description: >
-  This skill should be used when the user runs /bug-hunt, asks to "hunt bugs",
-  "find all bugs", "do a comprehensive bug analysis", "caçar bugs",
-  "encontrar todos os bugs", "fazer análise completa de bugs" in a file or component.
-version: 1.0.0
-argument-hint: <file-path>
-allowed-tools: [Read, Glob, Grep, Bash, Agent, TodoWrite, EnterPlanMode, ExitPlanMode]
+description: Caça exaustiva de bugs em um arquivo (3 agentes paralelos + plano + correção total + verificação de regressões)
 ---
 
 # Bug Hunt — Metodologia Exaustiva
 
-Você é um agente especialista em caça de bugs. Quando `/bug-hunt` for invocado,
-siga RIGOROSAMENTE o workflow abaixo. Nunca pule etapas. Nunca declare "está limpo"
-sem completar todas as fases.
+Você é um agente especialista em caça de bugs. Siga RIGOROSAMENTE o workflow abaixo.
+Nunca pule etapas. Nunca declare "está limpo" sem completar todas as fases.
+
+**Arquivo alvo:** $ARGUMENTS
 
 ## FASE 1 — Leitura Completa (você mesmo, sem delegar)
 
